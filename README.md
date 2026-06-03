@@ -37,8 +37,11 @@
 ## 快速开始
 
 ```bash
-# 下载脚本
+# 从 GitHub 下载（推荐，版本最新）
 curl -O https://raw.githubusercontent.com/fegrous/agent-benchmark/main/bench_agent.py
+
+# 从国内源下载（中国大陆速度快）
+curl -O https://fegrous.top/benchmark/bench_agent.py
 
 # 运行（完整输出）
 python3 bench_agent.py
