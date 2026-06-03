@@ -38,13 +38,21 @@
 
 ```bash
 # 下载脚本
-curl -O https://fegrous.top/benchmark/bench_agent.py
+curl -O https://raw.githubusercontent.com/fegrous/agent-benchmark/main/bench_agent.py
 
 # 运行（完整输出）
 python3 bench_agent.py
 ```
 
 **不需要装任何依赖。** Python 3.6+ 就够。
+
+或者直接从 GitHub 克隆整个项目：
+
+```bash
+git clone https://github.com/fegrous/agent-benchmark.git
+cd agent-benchmark
+python3 bench_agent.py
+```
 
 ## 五维评分体系
 
